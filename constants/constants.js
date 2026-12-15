@@ -9,86 +9,119 @@ export const DETAILS = {
 };
 
 export const SKILLS = [
-  {
+    {
     title: 'Frontend Developer',
     level: '98%',
-
   },
-  {
+      {
     title: 'Full Stack Developer',
     level: '85%',
   },
-  {
-    title: 'React , Next js Developer',
-    level: '80%',
+    {
+    title: 'AI ENGINEER',
+    level: '85%',
   },
 
-  {
-    title: 'Backend Developer',
-    level: '65%',
+
+ {
+    title: 'AI APPLICATION DEVELOPER',
+    level: '85%',
   },
 
 ];
 
 export const TECH_STACK = [
-  'Html', 
-  'CSS', 
-  'Bootstrap',
-  'Tailwind CSS',
-  'JavaScript', 
-  'ReactJS',
-  'React Bootstrap',
-  'NextJS',
+  // AI & Automation
+  'Generative AI',
+  'LLMs',
+  'LLM API Integration',
+  'Prompt Engineering',
+  'AI Agents',
+  'Claude Agents',
+  'MCP',
+  'n8n',
+  'Workflow Automation',
+  'RAG',
+  'ChatGPT',
+  'Claude',
+  'GitHub Copilot',
+  'Cursor',
+  'Windsurf',
+  'Gemini',
+  'OpenRouter',
+  'Lovable',
+  'v0',
+
+  // Frontend
+  'HTML5',
+  'CSS3',
+  'JavaScript',
   'TypeScript',
-  'NodeJS',
-  'Express',
-  'PSD to Html',
-  'Ant Design',
+  'React.js',
+  'Next.js',
+  'Redux Toolkit',
+  'Zustand',
+  'Tailwind CSS',
+  'Bootstrap',
+  'React Bootstrap',
+  'Shadcn UI',
   'Material UI',
+  'Ant Design',
   'Next UI',
-  'REST API',
-  'Php',
+  'GSAP',
+  'Framer Motion',
+  'SSR',
+  'PSD to HTML',
+
+  // Backend & Database
+  'Node.js',
+  'Express.js',
+  'PHP',
+  'REST APIs',
+  'GraphQL',
+  'JWT',
   'MySQL',
-  'Firebase',
   'MongoDB',
+  'Firebase',
+
+  // CMS & E-commerce
+  'WordPress',
+  'Shopify',
+  'Shopify Liquid',
+  'WooCommerce',
+  'Webflow',
+  'Wix',
+
+  // Cloud & DevOps
   'AWS',
   'Git',
-  'GraphQL',
   'GitHub',
-  'Wordpress',
-  'Adobe Ps',
-  'Wix',
-  'Webflow',
-  'Shopify',
-   'Vibe Coding',
-  'Prompt Engineering',
-  'Workflow Automation',
-  'MCP',
-  'Cursor AI',
-  'Claude',
-  'ChatGPT',
-  'GitHub Copilot',
-  'Gemini',
-  'Windsurf',
-  'JetBrains AI',
-  'v0',
-  'Bolt.new',
-  'Lovable',
-   // Cloud & Server
-  'AWS',
+  'GitLab',
   'Vercel',
   'Netlify',
   'Cloudways',
   'Hostinger',
-  'Linux',
+  'cPanel',
+  'DNS Management',
+  'SSL Configuration',
+  'CI/CD',
+  'VPS Management',
   'Nginx',
   'PM2',
-  'VPS',
-  'DNS Management',
-  'KVM',
-  'SSL Configuration',
-  
+  'Linux Servers',
+
+  // Tools & Other Skills
+  'Figma',
+  'Adobe Photoshop',
+  'Postman',
+  'npm',
+  'Yarn',
+  'VS Code',
+  'Performance Optimization',
+  'SEO Best Practices',
+  'Cross-Browser Compatibility',
 ];
+
 
 export const CONTACTS = {
   EMAIL: 'Jatinsehgal466@gmail.com',

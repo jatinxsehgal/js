@@ -4,7 +4,7 @@ const portfolio = [
         projectName: "RepoPilot Ai",
         url: "https://repopilot.ai/",
         image: "projects/repo.png",
-        projectDetail: "Built a modern AI-powered review management platform that enables businesses to manage customer reviews, generate AI-assisted responses, analyze sentiment, and automate reputation management from a single dashboard. Designed a fast, responsive, and user-friendly experience for businesses of all sizes",
+        projectDetail: "Developed a modern AI-powered review management platform for an agency project, featuring a scalable and responsive dashboard that enables businesses to manage customer reviews, generate AI-driven responses, analyze sentiment, and automate online reputation management. Implemented frontend interfaces, backend integrations, and API-driven functionality to deliver a seamless and efficient user experience.",
         technologiesUsed: [
             {
                 tech: "Node js"
@@ -13,17 +13,27 @@ const portfolio = [
                 tech: "Express js"
             },
              {
-                tech: "Design"
+                tech: "System design"
             },
-            {
-                tech: "Smooth animations"
-            },
+
              {
                 tech: "API's"
             },
             {
                 tech: "Goggle Auth"
             },
+             {
+                tech: "Opan AI"
+            },
+            {
+                tech: "MongoDB"
+            },
+             {
+                tech: "LLM's"
+            },
+            {
+                tech: "RAG"
+            }
           
 
             
@@ -297,146 +307,9 @@ const portfolio = [
             },
         ]
     },
-    {
+    
       
-        projectName: "Landing Pages",
-        image: "projects/Earth&elle.png",
-        technologiesUsed: [
-            {
-                tech: "ReactJS"
-            },
-            {
-                tech: "Html"
-            },
-            {
-                tech: "Css"
-            },
-            {
-                tech: "Sass"
-            },
-            
-        ]
-    },
-    {
-      
-        projectName: "Landing Pages",
-        image: "projects/Heety.jpeg",
-        technologiesUsed: [
-            {
-                tech: "ReactJS"
-            },
-            {
-                tech: "Html"
-            },
-            {
-                tech: "Css"
-            },
-            {
-                tech: "Sass"
-            },
-            
-        ]
-    },
-    {
-      
-        projectName: "Landing Pages",
-        image: "projects/Markiting.jpeg",
-        technologiesUsed: [
-            {
-                tech: "ReactJS"
-            },
-            {
-                tech: "Html"
-            },
-            {
-                tech: "Css"
-            },
-            {
-                tech: "Sass"
-            },
-            
-        ]
-    },
-    {
-      
-        projectName: "Landing Pages",
-        image: "projects/Product.jpeg",
-        technologiesUsed: [
-            {
-                tech: "ReactJS"
-            },
-            {
-                tech: "Html"
-            },
-            {
-                tech: "Css"
-            },
-            {
-                tech: "Sass"
-            },
-            
-        ]
-    },
-    {
-      
-        projectName: "Landing Pages",
-        image: "projects/Shop.jpeg",
-        technologiesUsed: [
-            {
-                tech: "ReactJS"
-            },
-            {
-                tech: "Html"
-            },
-            {
-                tech: "Css"
-            },
-            {
-                tech: "Sass"
-            },
-            
-        ]
-    },
-    {
-      
-        projectName: "Landing Pages",
-        image: "projects/sacred.jpeg",
-        technologiesUsed: [
-            {
-                tech: "ReactJS"
-            },
-            {
-                tech: "Html"
-            },
-            {
-                tech: "Css"
-            },
-            {
-                tech: "Sass"
-            },
-            
-        ]
-    },
-    {
-      
-        projectName: "Landing Pages",
-        image: "projects/Rings.jpeg",
-        technologiesUsed: [
-            {
-                tech: "ReactJS"
-            },
-            {
-                tech: "Html"
-            },
-            {
-                tech: "Css"
-            },
-            {
-                tech: "Sass"
-            },
-            
-        ]
-    },
+
    
 ]
 export default function handler(req, res) {

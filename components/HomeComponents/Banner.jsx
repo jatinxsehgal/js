@@ -22,12 +22,8 @@ const Banner = () => {
                                                 options={{
                                                     strings:
                                                         ['Full Stack Developer',
-                                                        'Frontend Developer',
-
-                                                        'Backend Developer',
-
-
-                                                            'Wordpress Developer'],
+                                                        'Prompt Engineer',
+'AI Engineer'],
                                                     autoStart: true,
                                                     loop: true,
                                                 }}
@@ -53,7 +49,7 @@ const Banner = () => {
                     </div>
 
                     <div className="flex items-center gap-x-1">
-                        <span className='text-base md:text-lg text-Green font-bold'>10+</span>
+                        <span className='text-base md:text-lg text-Green font-bold'>20+</span>
                         <span className='text-xs text-Snow'>Freelance Clients</span>
                     </div>
 
